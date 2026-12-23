@@ -49,7 +49,14 @@ function sisterBar() {
     el("span", { class: "lead" }, "THE 0 SERIES ·"),
     ...SISTER_SITES.map(([label, href]) => href
       ? el("a", { class: "sister-link", href }, label)
-      : el("span", { class: "sister-link", "data-active": "true", "aria-current": "page" }, label)));
+      : el("span", { class: "sister-link", "data-active": "true", "aria-current": "page" }, label)),
+    el("span", { class: "sister-sep", "aria-hidden": "true" }, "·"),
+    el("a", {
+      class: "sister-link sister-portfolio",
+      href: "https://danieltomaro.com",
+      target: "_blank",
+      rel: "noopener noreferrer",
+    }, "danieltomaro.com"));
 }
 const FOOT_LINKS = [
   ["How it works", "about.html"], ["Contact", "contact.html"],

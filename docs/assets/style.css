@@ -36,6 +36,7 @@ nav a.on{color:var(--acc-ink);background:var(--acc);font-weight:600}
 .sister-link{white-space:nowrap;padding:3px 9px;border-radius:999px;color:var(--mut);font-weight:600}
 .sister-link:hover{color:var(--ink)}
 .sister-link[data-active]{color:var(--ink);background:var(--chip);border:1px solid var(--line)}
+.sister-sep{color:var(--mut);opacity:.55;padding:0 2px;font-weight:700;user-select:none}
 
 /* hero */
 .hero{padding:26px 0 8px}
